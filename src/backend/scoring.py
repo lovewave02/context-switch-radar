@@ -33,7 +33,7 @@ def fragmentation_metrics(events: Iterable[dict]) -> dict:
     max_switches = len(ordered) - 1
     switch_ratio = switch_count / max_switches
     rapid_ratio = rapid_switch_count / max_switches
-    score = min(100.0, round((switch_ratio * 70 + rapid_ratio * 30) * 100, 2))
+    score = min(100.0, round(switch_ratio * 70 + rapid_ratio * 30, 2))
 
     return {
         "event_count": len(ordered),
